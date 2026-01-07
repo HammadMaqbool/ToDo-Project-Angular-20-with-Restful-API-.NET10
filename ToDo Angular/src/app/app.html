@@ -1,0 +1,12 @@
+<div class="d-flex">
+
+   @if(!router.url.includes('/loginuser'))
+   {
+         <app-sidebar></app-sidebar>
+   }
+   
+    <div class="flex-grow-1">
+        <router-outlet />
+    </div>
+</div>
+

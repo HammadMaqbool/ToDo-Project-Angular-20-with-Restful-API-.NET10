@@ -1,0 +1,26 @@
+<div class="container mt-5">
+    <h3>Edit Task</h3>
+
+    <form class="mt-4" [formGroup]="EditTaskForm" (ngSubmit)="onSubmit()" >
+        <div class="mb-3">
+            <label class="form-label">Task Title</label>
+            <input type="text" class="form-control" formControlName="title"  placeholder="Enter task title">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Details</label>
+            <textarea class="form-control" rows="3" formControlName="details"  placeholder="Enter details..."></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Status</label>
+            <select class="form-select" formControlName="isCompleted" >
+                <option [ngValue]=true>Complete</option>
+                <option [ngValue]=false>Pending</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-success m-2">Edit Task</button>
+        <a href="/showallnotes" class="btn btn-secondary">Back</a>
+    </form>
+</div>

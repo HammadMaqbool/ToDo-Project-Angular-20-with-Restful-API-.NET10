@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | TaskFlow</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="d-flex align-items-center justify-content-center vh-100">
+    <div class="card shadow-lg" style="width: 400px;">
+      <div class="card-body p-4">
+        <div class="text-center mb-4">
+          <i class="bi bi-check2-circle display-4 text-primary"></i>
+          <h3 class="mt-2">Login</h3>
+        </div>
+
+        <form (ngSubmit)="OnSubmit()" [formGroup]="LoginForm"  >
+          <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input type="email"  id="email" formControlName="username" class="form-control" placeholder="Enter your email" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" id="password" formControlName="password"  class="form-control" placeholder="Enter your password" required>
+          </div>
+
+
+          <button type="submit" class="btn btn-primary w-100">Login</button>
+
+          <div class="text-center mt-3">
+            <small class="text-muted">Don’t have an account? <a href="#" class="text-decoration-none">Register</a></small>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
